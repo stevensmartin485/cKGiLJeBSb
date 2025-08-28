@@ -1,0 +1,14 @@
+import random
+
+numbers = [random.randint(1, 100) for _ in range(20)]
+
+sum_numbers = sum(numbers)
+average_number = sum_numbers / len(numbers)
+max_number = max(numbers)
+min_number = min(numbers)
+
+print(f"Numbers: {numbers}")
+print(f"Sum of numbers: {sum_numbers}")
+print(f"Average number: {average_number}")
+print(f"Maximum number: {max_number}")
+print(f"Minimum number: {min_number}")
